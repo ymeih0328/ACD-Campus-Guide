@@ -1,0 +1,1151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#F1F8E9;
+    color:#263238;
+}z
+.container{
+    max-width:2000px;
+    width:100%;
+}
+
+header{
+    background:#2E7D32;
+    padding:20px;
+}
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap: 40px;
+}
+
+header h1{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav li{
+    margin-left:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+}
+nav a:hover{
+    color:#C8E6C9;
+}
+
+.hero{
+    padding:60px;
+}
+
+.hero-logo{
+    width:500px;
+    margin-bottom:20px;
+}
+
+.hero-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:80px;
+}
+
+.hero-text{
+    flex:1;
+    text-align:center;
+}
+
+.hero-text h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:20px;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:2000px;
+    border-radius:10px;
+}
+
+.sorting{
+    padding:30px;
+}
+
+.sorting h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    justify-content:space-evenly;
+    gap:30px;
+}
+
+.card{
+    width:300px;
+    text-align:center;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:15px;
+}
+
+.card{
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 20px;
+    background:#2E7D32;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:20px;
+    transition:0.3s;
+    text-decoration: none;
+}
+
+.btn:hover{
+      background:#43A047;
+    box-shadow:0 0 15px rgba(76,175,80,0.6);
+       transform: translateY(-3px) scale(1.05);
+}
+
+footer{
+    background:#2E7D32;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer h3{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+footer p{
+    margin:10px 0;
+    font-size:18px;
+    line-height:1.6;
+}
+
+.quiz{
+    width:600px;
+    margin:50px auto;
+    padding: 50px;
+    background:white;
+    text-align:center;
+    border:3px solid #2E7D32;
+    border-radius:10px;
+}
+
+.quiz h2{
+    color:#2E7D32;
+    margin-bottom:20px;
+}
+
+.quiz img{
+    width:200px;
+    height:200px;
+    margin-bottom:20px;
+}
+
+.quiz h3{
+    margin-bottom:20px;
+}
+
+.choices{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+#result{
+    margin-top:20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+#score{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.correct{
+    background: #4CAF50 !important;
+    color: white;
+}
+
+.wrong{
+    background: #F44336 !important;
+    color: white;
+}
+
+.slogan{
+    background:#E8F5E9;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.slogan h2{
+    color:#2E7D32;
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.slogan p{
+    font-size:20px;
+    color:#555;
+    font-style:italic;
+}
+
+.team{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.team h2{
+    font-size:42px;
+    color:#2E7D32;
+    margin-bottom:15px;
+}
+
+.team-description{
+    max-width:800px;
+    margin:0 auto 50px;
+    font-size:18px;
+    line-height:1.7;
+    color:#555;
+}
+
+.team-members{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.member-card{
+    width:320px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    transition:.3s;
+    display: flex;
+    flex-direction:column;
+}
+
+.member-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(46,125,50,.3);
+}
+
+.member-card img{
+    width:170px;
+    height:170px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #2E7D32;
+    margin-bottom:20px;
+    margin:0 auto 20px;
+}
+
+.member-card h3{
+    font-size:24px;
+    color:#2E7D32;
+    margin-bottom:15px;
+}
+
+.role{
+    display:inline-block;
+    background:#2E7D32;
+    color:white;
+    padding:10px 18px;
+    border-radius:30px;
+    font-size:15px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.member-card p{
+    font-size:16px;
+    line-height:1.7;
+    color:#555;
+}
+.socials{
+margin-top:auto;
+}
+
+.socials a{
+    display:inline-block;
+    padding:8px 14px;
+    background:#2E7D32;
+    color:white;
+    text-decoration:none;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.socials a:hover{
+    background:#43A047;
+    transform:translateY(-3px);
+}
+
+/*==========================
+        BIO HERO
+===========================*/
+
+.information{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:40px;
+
+    margin:40px 30px;
+    padding:25px;
+
+    background:#6B8E23;
+
+    border-radius:35px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.2);
+
+}
+
+
+.bio-content{
+
+    flex:1;
+
+    padding:60px;
+
+    background:#85B12C;
+
+    color:white;
+
+    border-radius:25px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+}
+
+
+
+.bio-content h2{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.bio-content p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    text-align:justify;
+
+}
+
+
+
+
+.bio-img{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#85B12C;
+
+    border-radius:25px;
+
+    padding:20px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+}
+
+
+
+.bio-img img{
+
+    width:100%;
+
+    max-width:420px;
+
+    object-fit:contain;
+
+}
+
+
+
+
+/*==========================
+     BIO TITLE
+===========================*/
+
+.textb{
+
+    margin:40px 30px;
+
+    padding:25px;
+
+    background:#556B2F;
+
+    color:white;
+
+    text-align:center;
+
+    font-size:34px;
+
+    font-weight:bold;
+
+    border-radius:30px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+}
+
+
+
+
+/*==========================
+      BIO CARDS
+===========================*/
+
+
+.c-container1,
+.c-container2{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:stretch;
+
+    gap:30px;
+
+    margin:30px;
+
+    padding:30px;
+
+    background:#6B8E23;
+
+    border-radius:40px;
+
+    flex-wrap:wrap;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+}
+
+
+
+
+.fp-card,
+.fs-card,
+.gw-card{
+
+    flex:1;
+
+    min-width:280px;
+
+    max-width:340px;
+
+
+    background:#85B12C;
+
+    color:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+
+
+
+.fp-card:hover,
+.fs-card:hover,
+.gw-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+}
+
+
+
+
+.fp-card img,
+.fs-card img,
+.gw-card img{
+
+    width:100%;
+
+    max-width:220px;
+
+    height:200px;
+
+    object-fit:contain;
+
+    margin:20px auto;
+
+    display:block;
+
+    background:#556B2F;
+
+    border-radius:15px;
+
+    padding:10px;
+
+}
+
+
+
+
+.fp-card h2,
+.fs-card h2,
+.gw-card h2{
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+
+.fp-card h3,
+.fs-card h3,
+.gw-card h3{
+
+    font-size:16px;
+
+    font-weight:normal;
+
+    line-height:1.8;
+
+    text-align:justify;
+
+}
+
+
+
+
+/*==========================
+        BIO BUTTON
+===========================*/
+
+.btn-content{
+
+    display:block;
+
+    margin:50px auto;
+
+    padding:18px 35px;
+
+    background:#556B2F;
+
+    color:white;
+
+    border:none;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.btn-content:hover{
+
+    background:#6B8E23;
+
+    transform:translateY(-4px);
+
+}
+
+/*==========================
+      NON-BIO HERO
+===========================*/
+
+.information2{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    margin:40px 30px;
+    padding:25px;
+    background:#0D47A1;
+    border-radius:35px;
+    box-shadow:0 6px 18px rgba(0,0,0,.2);
+}
+
+.nonBio-content{
+    flex:1;
+    padding:60px;
+    background:#1976D2;
+    color:white;
+    border-radius:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+
+.nonBio-content h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.nonBio-content p{
+    font-size:18px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+.nonBio-img{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#1976D2;
+    border-radius:25px;
+    padding:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+
+.nonBio-img img{
+    width:100%;
+    max-width:420px;
+    object-fit:contain;
+}
+
+.textb2{
+    margin:40px 30px;
+    padding:25px;
+    background:#1565C0;
+    color:white;
+    text-align:center;
+    font-size:34px;
+    font-weight:bold;
+    border-radius:30px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+/*==========================
+    NON-BIO TIPS
+===========================*/
+
+.tips-section{
+    margin:60px 30px;
+    text-align:center;
+}
+
+.tips-section h2{
+    font-size:40px;
+    color:#1565C0;
+    margin-bottom:40px;
+}
+
+.tips-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.tip-card{
+    flex:1;
+    min-width:250px;
+    max-width:330px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.tip-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+.tip-card h3{
+    color:#1565C0;
+    margin-bottom:15px;
+}
+
+.tip-card p{
+    color:#555;
+    line-height:1.7;
+}
+/*==========================
+      NON-BIO CARDS
+===========================*/
+
+.waste-disp2{
+    margin:30px;
+}
+
+
+.c-container3,
+.c-container4{
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+    flex-wrap:wrap;
+    gap:30px;
+    margin:30px;
+    padding:30px;
+    background:#0D47A1;
+    border-radius:40px;
+    box-shadow:2px 2px 8px rgba(0,0,0,.2);
+}
+
+
+.ac-card,
+.gb-card,
+.pb-card{
+    flex:1;
+    min-width:280px;
+    max-width:340px;
+    background:#1976D2;
+    color:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+
+.ac-card:hover,
+.gb-card:hover,
+.pb-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+
+.ac-card img,
+.gb-card img,
+.pb-card img{
+    width:100%;
+    max-width:220px;
+    height:200px;
+    object-fit:contain;
+    margin:20px auto;
+    display:block;
+    background:#1565C0;
+    border-radius:15px;
+    padding:10px;
+}
+
+
+.ac-card h2,
+.gb-card h2,
+.pb-card h2{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+
+.ac-card h3,
+.gb-card h3,
+.pb-card h3{
+    font-size:16px;
+    font-weight:normal;
+    line-height:1.8;
+    text-align:justify;
+}
+
+
+/*==========================
+      NEXT BUTTON
+===========================*/
+
+.next2{
+    display:block;
+    margin:50px auto;
+    padding:18px 35px;
+    background:#1565C0;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+
+.next2:hover{
+    background:#1976D2;
+    transform:translateY(-4px);
+}
+
+/*==========================
+ NON-BIO RESPONSIVE
+===========================*/
+/*==========================
+      RECYCLABLE HERO
+===========================*/
+
+.information3{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    margin:40px 30px;
+    padding:25px;
+    background:#F9A825;
+    border-radius:35px;
+    box-shadow:0 6px 18px rgba(0,0,0,.2);
+}
+
+.recycle-content{
+    flex:1;
+    padding:60px;
+    background:#FFCA28;
+    color:white;
+    border-radius:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+
+.recycle-content h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.recycle-content p{
+    font-size:18px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+.recycle-img{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#FFCA28;
+    border-radius:25px;
+    padding:20px;
+}
+
+.recycle-img img{
+    width:100%;
+    max-width:420px;
+}
+
+
+
+/*==========================
+    RECYCLABLE TITLE
+===========================*/
+
+.textb3{
+    margin:40px 30px;
+    padding:25px;
+    background:#F57F17;
+    color:white;
+    text-align:center;
+    font-size:34px;
+    font-weight:bold;
+    border-radius:30px;
+}
+
+
+
+/*==========================
+    RECYCLABLE CARDS
+===========================*/
+
+.c-container5{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:30px;
+    padding:30px;
+    background:#FFD54F;
+    border-radius:40px;
+    flex-wrap:wrap;
+
+}
+
+
+.plastic-card,
+.glass-card,
+.can-card{
+
+    flex:1;
+    min-width:280px;
+    max-width:340px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+
+.plastic-card:hover,
+.glass-card:hover,
+.can-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+.plastic-card img,
+.glass-card img,
+.can-card img{
+
+    width:100%;
+    max-width:220px;
+    height:200px;
+    object-fit:contain;
+
+    margin:20px auto;
+
+}
+
+
+.plastic-card h2,
+.glass-card h2,
+.can-card h2{
+
+    font-size:28px;
+    color:#F57F17;
+}
+
+
+.plastic-card h3,
+.glass-card h3,
+.can-card h3{
+
+    font-size:16px;
+    line-height:1.8;
+    font-weight:normal;
+    text-align:justify;
+}
+
+@media (max-width:768px){
+
+    body{
+        overflow-x:hidden;
+    }
+
+
+    .container{
+        width:90%;
+        margin:auto;
+    }
+
+    header .container{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+
+    nav ul{
+        flex-direction:column;
+        gap:15px;
+    }
+
+
+    nav li{
+        margin:0;
+    }
+
+    .hero{
+        padding:30px 15px;
+    }
+
+
+    .hero-content{
+        flex-direction:column;
+        gap:30px;
+    }
+
+
+    .hero-text h2{
+        font-size:32px;
+    }
+
+
+    .hero-text p{
+        font-size:16px;
+    }
+
+
+    .hero-logo{
+        width:100%;
+        max-width:300px;
+    }
+
+
+    .hero-image img{
+        width:100%;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+
+    .card{
+        width:90%;
+    }
+
+    .quiz{
+        width:90%;
+        margin:30px auto;
+        padding:20px;
+    }
+
+
+    .quiz img{
+        width:150px;
+        height:150px;
+    }
+
+
+    .quiz h2{
+        font-size:24px;
+    }
+
+
+    .quiz h3{
+        font-size:18px;
+    }
+
+
+    .information,
+    .information2,
+    .information3{
+        flex-direction:column;
+    }
+
+
+    .bio-content,
+    .nonBio-content,
+    .recycle-content{
+
+        padding:25px;
+
+    }
+
+
+    .bio-content h2,
+    .nonBio-content h2,
+    .Recycle-content h2{
+
+        font-size:30px;
+
+    }
+
+
+    .bio-content p,
+    .nonBio-content p,
+    .recycle-content p{
+
+        font-size:16px;
+
+    }
+
+
+    .bio-img img,
+    .nonBio-img img,
+    .recycle-img img{
+
+        max-width:280px;
+
+    }
+
+    .c-container1,
+    .c-container2,
+    .c-container3,
+    .c-container4,
+    .c-container5{
+
+        margin:15px;
+        padding:15px;
+
+    }
+
+}

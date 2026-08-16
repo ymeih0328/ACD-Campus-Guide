@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waste Sorting Quiz | Green Campus Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="home">
+    <div class="container">
+        <h1>Green Campus Guide</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="quiz.html">Start Quiz</a></li>
+                <li><a href="team.html">DevTeam</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main>
+
+<section id="quiz" class="quiz">
+
+    <h2>Waste Sorting Quiz</h2>
+
+    <img id="questionImage" src="banana.png" alt="Waste">
+
+    <h3 id="question">
+        Where should this waste go?
+    </h3>
+
+    <div class="choices">
+
+     <button id="bio" class="btn" onclick="checkAnswer('bio')">Biodegradable</button>
+
+<button id="nonbio" class="btn" onclick="checkAnswer('nonbio')">Non-Biodegradable</button>
+
+<button id="recycle" class="btn" onclick="checkAnswer('recycle')">Recyclable</button>
+
+    </div>
+
+    <p id="result"></p>
+
+</section>
+
+</main>
+
+
+<section class="slogan">
+    <h2>"Small Actions, Big Impact."</h2>
+    <p>Sort Waste Today, Save Our Campus Tomorrow.</p>
+</section>
+
+<footer>
+    <h3>Contact Us</h3>
+    <p>📍 Assumption College of Davao</p>
+    <p>📧 greencampus@acd.edu.ph</p>
+    <p>📞 (082) 123-4567</p>
+
+    <br>
+
+    <p>&copy; 2026 Green Campus Guide | All Rights Reserved.</p>
+</footer>
+    <script src="quiz.js"></script>
+
+</body>
+</html>
